@@ -1,32 +1,36 @@
 
-# Hey there! 👋 I'm Ishita Srivastava
+# Hey, I'm Ishita Srivastava 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!+%F0%9F%91%8B;Computer+Science+Student+%F0%9F%92%BB;Exploring+Software+Development+%F0%9F%9A%80;Learning+AI+%26+Generative+AI+%F0%9F%A4%96;Turning+ideas+into+projects+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Welcome+to+my+little+corner+of+GitHub!;Computer+Science+Student+%7C+Developer;Exploring+AI+%26+Emerging+Tech;Building+ideas+into+real+projects;Always+learning%2C+always+creating." alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <i>Curious mind. Constant learner. Building one project at a time.</i>
+  <i>Curious by nature. Creative by instinct. Always building something.</i>
 </p>
 
 ---
 
-### 👩🏻‍💻 About Me
+### ✦ A Little About Me
 
-I'm a third-year Computer Science Engineering student who enjoys exploring technology, solving problems and building things that bring ideas to life.
+I'm a third-year Computer Science Engineering student interested in the intersection of technology, creativity and problem-solving.
 
-- 💻 Interested in Software Development, AI/ML and Generative AI.
-- 🧩 Currently strengthening my Data Structures & Algorithms skills.
-- 🚀 Enjoy working on projects and experimenting with new technologies.
-- 🌱 Always learning something new and looking for opportunities to grow.
+- 💻 Exploring Software Development, AI/ML and Generative AI.
+- 🧩 Working on strengthening my Data Structures & Algorithms skills.
+- 🚀 I enjoy turning ideas into practical projects and learning by building.
+- 🎹 Drawn to creativity in all forms — whether it's through technology or music.
 
-### ⚡ Tech Stack
+### ⚙️ Tools & Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,js,react,fastapi,mongodb,mysql,git,github,vscode&theme=dark&perline=5" />
+  <img src="https://skillicons.dev/icons?i=java,python,js,react,fastapi,mongodb,mysql,git,github,vscode&theme=dark&perline=5" alt="Tech stack" />
 </p>
 
-### 🌐 Let's Connect
+### 🌌 Beyond the Code
+
+I believe there's always something new to explore. I'm interested in emerging technologies, enjoy experimenting with ideas, and love finding creative ways to solve problems.
+
+### 🤝 Find Me Around the Web
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ishita-srivastava-/">
@@ -44,6 +48,6 @@ I'm a third-year Computer Science Engineering student who enjoys exploring techn
 </p>
 
 <p align="center">
-  <b>Thanks for stopping by! ✨</b><br/>
-  <i>Keep exploring. Keep building. Keep growing.</i>
+  <b>Thanks for stopping by!</b><br/>
+  <i>Stay curious. Keep creating. ✨</i>
 </p>
